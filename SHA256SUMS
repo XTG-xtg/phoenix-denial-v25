@@ -1,0 +1,16 @@
+d7a5f83a8f9757171d1268f8ed745650f5ea25107086b6a3d8178936ba6202d3  overlay/etc/sudoers.d/20-phone-fingerprint
+76afc11dabf26d72e4bf5f3c2c64ab6afc42ade74aafecd8e953ef9b12e792ff  overlay/usr/lib/modules/7.4.0+/fingerprint/sensor.conf
+ccf5f19290a91033e197eb04a695c8b9dd63d301ceeac570974ea859e9b5f59f  overlay/usr/lib/systemd/system/fprintd.service.d/60-phoenix-gf3626.conf
+9d20abfb48626f072cf01595af31891ed8d6af669ba5a8910521cdcaf2f115ea  overlay/usr/lib/systemd/system/gf3626-qseecom-resident.service
+d42eb86034c4e4615a42265fdff9db48f3f41e77fb84d8dc75e1c2890415502c  overlay/usr/lib/sysusers.d/gatekeeper.conf
+063bff6ef573ab1950d7e4e1c8f0239b38f7308017f45a595bba0cc212812d8b  scripts/install.sh
+ff7bf63952a70f0a84c26f3ddc48c449b4bbd3dd906a0678b0c316d8e278311b  scripts/rollback.sh
+d58dc6b588b8c6c6a0e49901c70e15521037fd0e0a10a7574b560c2e2c016ca7  scripts/verify.sh
+4b0de1a6f54473db81d282422ed6032a7976656415010c8545f20ff1fc2ae072  packages/fingerprint-phonewave-2026.12.25.r60-2-aarch64.pkg.tar.zst
+fe9b03c39022815ad2ddab286c51807b9d244fc01f93ac70b300431ab3dc5af0  packages/fingerprint-phonewave-2026.12.25.r60-2-aarch64.pkg.tar.zst.sig
+451ef5a307450a3d3da30222a622622761963d78c53c6bc530015757ab1e65a7  packages/fprintd-1.94.5-2-aarch64.pkg.tar.xz
+332061f9c196f86712269519aa293253dcec2b30e50a672770806a84decb4f2d  packages/fprintd-1.94.5-2-aarch64.pkg.tar.xz.sig
+db0e8ddaa184fc1ddb8a6871790aa0824e352b7b2280fc7f10800258d9f79ee6  packages/libfprint-phonewave-2026.12.25.r60-2-aarch64.pkg.tar.zst
+178f10539f01ddccd4fb63fb6525b199ee737f8de308ed5711e6993063829f78  packages/libfprint-phonewave-2026.12.25.r60-2-aarch64.pkg.tar.zst.sig
+43cb6f36edbdfe17567550cbe30122da49a128299996656687ad1e780ef99b07  packages/libgusb-0.4.9-2-aarch64.pkg.tar.xz
+66eba9db2b62686e53024cfa6eb6ba3213bce93d1bb0e8af7c7f8e81fc24bc37  packages/libgusb-0.4.9-2-aarch64.pkg.tar.xz.sig

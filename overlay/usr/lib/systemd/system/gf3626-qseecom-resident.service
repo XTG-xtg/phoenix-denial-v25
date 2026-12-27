@@ -1,0 +1,35 @@
+# Resident Goodix GF3626ZS1 capacitive fingerprint session over legacy QSEECOM
+# (/dev/qseecom_app + /dev/tee_fp) for Redmi K30 4G (phoenix, SM7150).
+# Companion unit to Worker 1's ported gf3626-qseecom-worker binary.
+# Replaces upstream Beanpod gf3626-resident.service without conflicting with it.
+[Unit]
+Description=Goodix GF3626ZS1 fingerprint session (QSEECOM)
+Wants=qseecom-secure-storage.service
+After=qseecom-secure-storage.service systemd-tmpfiles-setup.service
+Before=fprintd.service
+ConditionPathExists=/usr/lib/phonewave-fingerprint/gf3626-qseecom-worker
+ConditionPathExists=/dev/qseecom_app
+ConditionPathExists=/dev/tee_fp
+
+[Service]
+Type=notify
+ExecStart=/usr/lib/phonewave-fingerprint/gf3626-qseecom-worker serve -
+WatchdogSec=30
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=5
+StateDirectory=phonewave-fingerprint
+StateDirectoryMode=0700
+ProtectSystem=strict
+ProtectHome=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes
+ReadWritePaths=/run/phonewave-fingerprint -/run/fingerprint-enroll
+DevicePolicy=closed
+DeviceAllow=/dev/qseecom_app rw
+DeviceAllow=/dev/tee_fp rw
+CapabilityBoundingSet=CAP_SYS_ADMIN
+Environment=GF_SYNC_HMAC_KEY=1
+
+[Install]
+WantedBy=multi-user.target
